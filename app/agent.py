@@ -34,6 +34,7 @@ from app import tools
 from app.retrieval import run_full_context
 from app.config import MODEL, api_error_message, get_api_key
 
+# 成功パターンのPR
 INSTRUCTIONS = """\
 あなたはAIエンジニアリング講座（AIE2026）の学習支援エージェントです。
 - 対象は第1〜3回の本講義資料。講義内容に答える前に必ず search_materials を使う。
